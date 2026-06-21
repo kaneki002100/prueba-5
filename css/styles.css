@@ -1,0 +1,28 @@
+.contenedor{
+    width: 670px;
+    height: 220px;
+    background-color: antiquewhite;
+    margin: 15px;
+    padding: 10px;
+}
+.caja-1{
+    width: 200px;
+    height: 200px;
+    background-color: aqua;
+    display: inline-block;
+    margin: 8px;
+}
+.caja-2{
+    width: 200px;
+    height: 200px;
+    background-color: greenyellow;
+    display: inline-block;
+    margin: 8px;
+}
+.caja-3{
+    width: 200px;
+    height: 200px;
+    background-color: red;
+    display: inline-block;
+    margin: 8px;
+}
